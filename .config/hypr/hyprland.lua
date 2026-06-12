@@ -52,6 +52,9 @@ hl.env("HYPRCURSOR_SIZE", "28")
 hl.env("HYPRCURSOR_THEME", "rose-pine-hyprcursor")
 hl.env("QT_STYLE_OVERRIDE", "Kvantum")
 
+hl.env("XDG_CURRENT_DESKTOP", "Hyprland")
+hl.env("XDG_SESSION_TYPE", "wayland")
+hl.env("XDG_SESSION_DESKTOP", "Hyprland")
 
 -----------------------
 ---- LOOK AND FEEL ----
@@ -163,8 +166,8 @@ hl.config({
 
 hl.config({
     misc = {
-        force_default_wallpaper = -1,    -- Set to 0 or 1 to disable the anime mascot wallpapers
-        disable_hyprland_logo   = false, -- If true disables the random hyprland logo / anime girl background. :(
+        force_default_wallpaper = 0,    -- Set to 0 or 1 to disable the anime mascot wallpapers
+        disable_hyprland_logo   = true, -- If true disables the random hyprland logo / anime girl background. :(
     },
 })
 
