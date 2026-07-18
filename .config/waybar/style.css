@@ -1,5 +1,5 @@
 @define-color foreground #a6acd8;
-@define-color background #010101;
+@define-color background rgba(1, 1, 1, 0.75);
 @define-color buttonbackground #1d1d1d;
 
 * {
