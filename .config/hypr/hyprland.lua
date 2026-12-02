@@ -19,7 +19,7 @@ hl.monitor({
 
 hl.monitor({
     output   = "DP-2",
-    mode     = "1920x1080@60",
+    mode     = "3840x2160@30",
     position = "auto",
     scale    = "1",
     disabled = true,
@@ -211,6 +211,7 @@ local mainMod = "SUPER" -- Sets "Windows" key as main modifier
 -- Example binds, see https://wiki.hypr.land/Configuring/Basics/Binds/ for more
 hl.bind(mainMod .. " + SPACE", hl.dsp.exec_cmd("rofi -show drun -show-icons"))
 hl.bind(mainMod .. " + Q", hl.dsp.exec_cmd("kitty"))
+hl.bind(mainMod .. " + A", hl.dsp.exec_cmd("kitty btop"))
 hl.bind(mainMod .. " + W", hl.dsp.exec_cmd("zen-browser"))
 hl.bind(mainMod .. " + E", hl.dsp.exec_cmd("thunar"))
 hl.bind(mainMod .. " + R", hl.dsp.exec_cmd("fsearch"))
